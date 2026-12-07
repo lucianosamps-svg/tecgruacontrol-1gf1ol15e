@@ -81,6 +81,19 @@ export default {
           4: 'hsl(var(--chart-4))',
           5: 'hsl(var(--chart-5))',
         },
+        // Identidade TecGrua (extraída dos manuais da marca)
+        'tecgrua-blue': '#1A42AF',
+        'tecgrua-orange': '#FF8015',
+        tecgrua: {
+          blue: '#1A42AF',
+          'blue-dark': '#12307F',
+          'blue-deep': '#0C2260',
+          orange: '#FF8015',
+          'orange-hover': '#E8700A',
+          graphite: '#1A1A1A',
+          card: '#FFFFFF',
+          bg: '#F4F6FB',
+        },
       },
       borderRadius: {
         lg: 'var(--radius)',
